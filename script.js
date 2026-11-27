@@ -314,3 +314,36 @@ function createHeartBurst(heart) {
     }
 
 }
+// BIRTHDAY BACKGROUND MUSIC
+
+const birthdayMusic = document.getElementById("birthdayMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+let musicPlaying = false;
+
+// Start music when the surprise is opened
+startButton.addEventListener("click", async () => {
+    try {
+        await birthdayMusic.play();
+        musicPlaying = true;
+        musicToggle.textContent = "🎵 Music On";
+    } catch (error) {
+        console.log("Music playback could not start:", error);
+    }
+});
+
+musicToggle.addEventListener("click", async () => {
+    if (musicPlaying) {
+        birthdayMusic.pause();
+        musicPlaying = false;
+        musicToggle.textContent = "🔇 Music Off";
+    } else {
+        try {
+            await birthdayMusic.play();
+            musicPlaying = true;
+            musicToggle.textContent = "🎵 Music On";
+        } catch (error) {
+            console.log("Music playback failed:", error);
+        }
+    }
+});
