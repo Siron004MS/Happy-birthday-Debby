@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday, Debby ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="welcome-screen">
+
+        <!-- SCREEN 1: WELCOME -->
+
+        <section id="welcomeScreen" class="screen active">
+
+            <div class="floating-hearts">♡ ♥ ♡</div>
+
+            <div class="welcome-content">
+
+                <p class="small-heading">
+                    A LITTLE SURPRISE FOR YOU
+                </p>
+
+                <h1>
+                    Hey, <span>Debby ❤️</span>
+                </h1>
+
+                <p class="intro">
+                    Today is a little more special because the world
+                    gets to celebrate someone wonderful.
+                </p>
+
+                <p class="question">
+                    Are you ready for a little birthday magic?
+                </p>
+
+                <button id="startButton">
+                    Open your surprise ❤️
+                </button>
+
+                <p class="footer-note">
+                    Made with a little extra love ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 2: HEART HUNT GAME -->
+
+        <section id="gameScreen" class="screen">
+
+            <div class="game-content">
+
+                <p class="small-heading">
+                    A LITTLE GAME JUST FOR YOU
+                </p>
+
+                <h2>
+                    The Heart Hunt 💗
+                </h2>
+
+                <p class="game-intro">
+                    Favour, I've hidden five little hearts for you.
+                    Find them all to unlock your birthday surprise!
+                </p>
+
+                <div class="progress-container">
+
+                    <span id="progressText">
+                        Hearts collected: 0 / 5
+                    </span>
+
+                    <div class="progress-track">
+                        <div id="progressBar"></div>
+                    </div>
+
+                </div>
+
+                <div class="heart-arena" id="heartArena">
+
+                    <button class="heart" data-heart="0" aria-label="Collect heart one">♥</button>
+                    <button class="heart" data-heart="1" aria-label="Collect heart two">♥</button>
+                    <button class="heart" data-heart="2" aria-label="Collect heart three">♥</button>
+                    <button class="heart" data-heart="3" aria-label="Collect heart four">♥</button>
+                    <button class="heart" data-heart="4" aria-label="Collect heart five">♥</button>
+
+                    <p class="arena-hint">
+                        Tap a heart to collect it ♡
+                    </p>
+
+                </div>
+
+                <div id="heartMessage" class="heart-message" aria-live="polite">
+                    Your little messages will appear here...
+                </div>
+
+                <div id="gameComplete" class="game-complete hidden">
+
+                    <div class="celebration-icon">💗</div>
+
+                    <h3>You found all the love!</h3>
+
+                    <p>
+                        Five hearts, five little reminders that
+                        someone is celebrating you today.
+                    </p>
+
+                    <button id="continueButton">
+                        Continue to your surprise ✨
+                    </button>
+
+                </div>
+
+            </div>
+
+                </section>
+
+        <!-- SCREEN 3: BIRTHDAY CAKE -->
+
+        <section id="cakeScreen" class="screen">
+
+            <div class="cake-content">
+
+                <p class="small-heading">
+                    A MOMENT JUST FOR YOU
+                </p>
+
+                <h2>Make a Birthday Wish, Favour ✨</h2>
+
+                <p class="cake-intro">
+                    Five little candles, five beautiful wishes.
+                    Click each flame to make your wish come true.
+                </p>
+
+                <div class="cake-scene">
+
+                    <div class="cake-glow"></div>
+
+                    <!-- CANDLES -->
+
+                    <div class="candles">
+
+                        <button class="candle" aria-label="Blow out candle 1">
+                            <span class="flame"></span>
+                            <span class="wick"></span>
+                        </button>
+
+                        <button class="candle" aria-label="Blow out candle 2">
+                            <span class="flame"></span>
+                            <span class="wick"></span>
+                        </button>
+
+                        <button class="candle" aria-label="Blow out candle 3">
+                            <span class="flame"></span>
+                            <span class="wick"></span>
+                        </button>
+
+                        <button class="candle" aria-label="Blow out candle 4">
+                            <span class="flame"></span>
+                            <span class="wick"></span>
+                        </button>
+
+                        <button class="candle" aria-label="Blow out candle 5">
+                            <span class="flame"></span>
+                            <span class="wick"></span>
+                        </button>
+
+                    </div>
+
+                    <!-- CAKE -->
+
+                    <div class="cake">
+
+                        <div class="cake-top"></div>
+
+                        <div class="cake-middle">
+                            <div class="icing-drip"></div>
+                        </div>
+
+                        <div class="cake-bottom">
+                            <div class="cake-decoration">
+                                ♡ ♡ ♡
+                            </div>
+                        </div>
+
+                        <div class="cake-plate"></div>
+
+                    </div>
+
+                </div>
+
+                <p id="candleProgress" class="candle-progress">
+                    Candles blown out: 0 / 5
+                </p>
+
+                <div id="cakeComplete" class="cake-complete hidden">
+
+                    <h3>Happy Birthday, Debby! ❤️</h3>
+
+                    <p>
+                        May every wish your heart carries find
+                        its way into your beautiful life.
+                    </p>
+
+                    <p class="wish-note">
+                        You deserve all the happiness in the world. 🌷
+                    </p>
+
+                    <button id="letterButton">
+                        There's something I want you to read 💌
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- SCREEN 4: THE BIRTHDAY LETTER -->
+
+<section id="letterScreen" class="screen">
+
+    <div class="letter-content">
+
+        <p class="small-heading">A LITTLE SOMETHING FROM MY HEART</p>
+
+        <h2>For You, Favour ❤️</h2>
+
+        <p class="letter-intro">
+            Some things are better expressed from the heart.
+        </p>
+
+        <!-- ENVELOPE -->
+
+        <div class="envelope-container">
+
+            <button id="envelopeButton" class="envelope"
+                    aria-label="Open your birthday letter">
+
+                <div class="envelope-back"></div>
+                <div class="envelope-letter"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+
+                <div class="envelope-seal">♥</div>
+
+            </button>
+
+            <p id="envelopeHint">A little letter, just for you. Tap to open 💌</p>
+
+        </div>
+
+        <!-- THE LETTER -->
+
+        <article id="letterPaper" class="letter-paper">
+
+            <p class="letter-date">A special day for a special person ♡</p>
+
+            <h3>Dear Debby,</h3>
+
+            <p>
+                Happy Birthday! ❤️
+            </p>
+
+            <p>
+                Today, I just want to take a moment to appreciate you.
+                Sometimes, we get so caught up in the busyness of life
+                that we forget to tell the people around us how much
+                their presence means. So today, I want you to know that
+                you are appreciated, valued and celebrated.
+            </p>
+
+            <p>
+                There is something beautiful about having people who
+                make this world a little warmer simply by being
+                themselves. I hope you never underestimate the
+                difference your presence can make. You deserve to
+                receive the same kindness, joy and happiness that you
+                bring into the lives of others.
+            </p>
+
+            <p>
+                And beyond the birthday celebrations, I hope you always
+                remember how special you are. May you never feel that
+                you have to become someone else to be worthy of love,
+                respect or happiness. Keep being yourself, keep growing
+                and keep embracing all the beautiful things that make
+                you who you are.
+            </p>
+
+            <p>
+                As you begin another year, my prayer is that God goes
+                before you in everything. May He guide your steps,
+                strengthen you through difficult moments, give you
+                peace when life feels uncertain and open doors that
+                lead you towards the purpose He has prepared for you.
+            </p>
+
+            <p>
+                May this new chapter bring answered prayers, meaningful
+                experiences, genuine happiness, beautiful surprises
+                and countless reasons to smile. May you find courage
+                when you need it, hope when things seem difficult and
+                the wisdom to recognise the blessings along the way.
+            </p>
+
+            <p>
+                Thank you for being you, Debby. I hope today reminds
+                you that your life is worth celebrating, not just
+                because it is your birthday, but because you are here.
+            </p>
+
+            <p>
+                Keep shining, Favour. The world still has so many
+                beautiful things waiting for you.
+            </p>
+
+            <p class="letter-signoff">
+                With warmth and lots of good wishes, ❤️
+            </p>
+
+            <p class="letter-signature">
+                Happy Birthday, Debby! 🌷
+            </p>
+
+            <div class="letter-hearts">♡ ♥ ♡</div>
+
+        </article>
+
+    </div>
+
+</section>
+
+      </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
